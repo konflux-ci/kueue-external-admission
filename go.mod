@@ -16,7 +16,7 @@ require (
 	k8s.io/client-go v0.32.3
 	k8s.io/utils v0.0.0-20241210054802-24370beab758
 	sigs.k8s.io/controller-runtime v0.20.3
-	sigs.k8s.io/kueue v0.11.6
+	sigs.k8s.io/kueue v0.21.0
 )
 
 require (
